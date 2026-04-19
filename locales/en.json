@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "title": "Personalized Cosmetic AI — AI Skincare That Fits You",
+    "description": "AI-powered skincare analysis, personalized routines, ingredient checks, and premium recommendations.",
+    "ogTitle": "Personalized Cosmetic AI",
+    "ogDescription": "AI that understands your skin better than you do."
+  },
+  "nav": {
+    "brand": "PCA Skin AI",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "demo": "Demo",
+    "chat": "Chat",
+    "pricing": "Pricing",
+    "login": "Log in",
+    "register": "Sign up",
+    "dashboard": "Dashboard",
+    "logout": "Log out",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "badge": "AI skincare assistant",
+    "title": "AI That Understands Your Skin Better Than You Do",
+    "subtitle": "Personalized routines, ingredient-aware picks, and gentle guidance — engineered for real skin, not guesswork.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "Try Demo",
+    "trustLine": "Privacy-first • Dermatologist-informed UX • Built for daily rituals",
+    "cardTitle": "PCA Routine Stack",
+    "cardDesc": "Cleanser · Essence · Barrier cream · SPF — orchestrated by AI context."
+  },
+  "features": {
+    "eyebrow": "Capabilities",
+    "sectionTitle": "Everything your routine was missing",
+    "sectionSubtitle": "Premium tooling designed like a luxury serum — precise, calm, and obsessively refined.",
+    "skinAnalysis": {
+      "title": "AI Skin Analysis",
+      "desc": "Interpret tone, texture cues, and seasonal shifts from photos or descriptions."
+    },
+    "routineBuilder": {
+      "title": "Personalized Routine Builder",
+      "desc": "Morning & evening stacks tuned to your sensitivity and climate."
+    },
+    "recommendations": {
+      "title": "Product Recommendations",
+      "desc": "Match actives to your goals with clear \"why this product\" reasoning."
+    },
+    "ingredientChecker": {
+      "title": "Ingredient Checker",
+      "desc": "Decode INCI lists and flag conflicts before you buy."
+    },
+    "progress": {
+      "title": "Progress Tracking",
+      "desc": "Visual checkpoints that reward consistency without pressure."
+    },
+    "notifications": {
+      "title": "Smart Notifications",
+      "desc": "Adaptive reminders that respect your schedule and barrier days."
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Flow",
+    "sectionTitle": "How it works",
+    "sectionSubtitle": "Three calm steps from confusion to clarity.",
+    "step1": {
+      "title": "Describe or upload your skin",
+      "desc": "Tell us how your skin feels — or share a photo for richer context."
+    },
+    "step2": {
+      "title": "AI analyzes your needs",
+      "desc": "Our models weigh barriers, triggers, and goals — not buzzwords."
+    },
+    "step3": {
+      "title": "Get a personalized routine",
+      "desc": "Receive clear steps, swaps, and checkpoints you can trust."
+    }
+  },
+  "demo": {
+    "eyebrow": "Simulated",
+    "sectionTitle": "Interactive demo",
+    "sectionSubtitle": "Try a simulated analysis — no signup required.",
+    "label": "Describe your skin",
+    "placeholder": "e.g. dry cheeks, oily T-zone, occasional acne…",
+    "analyze": "Analyze",
+    "analyzing": "Analyzing…",
+    "resultTitle": "Suggested focus",
+    "fallback": "Based on your notes, prioritize barrier support and gradual actives.",
+    "hint": "Tip: try keywords like \"dry\", \"acne\", \"redness\", or \"aging\".",
+    "idlePanel": "Your simulated routine preview will appear here after analysis.",
+    "loadingSteps": ["Reading your skin story", "Mapping triggers", "Drafting routine"],
+    "routineTitle": "Routine outline",
+    "results": {
+      "hydration": {
+        "focus": "Hydration & barrier repair",
+        "items": ["Creamy non-foaming cleanse (AM/PM)", "Hyaluronic + ceramide essence", "Rich barrier cream (PM)"]
+      },
+      "acne": {
+        "focus": "Clarity & oil balance",
+        "items": ["Low-pH salicylic wash (2–3×/week, PM)", "Niacinamide + lightweight gel", "Non-comedogenic SPF 50+ (AM)"]
+      },
+      "sensitive": {
+        "focus": "Calm & redness care",
+        "items": ["Micro-micellar or oil cleanse", "Centella / azelaic support", "Mineral SPF (AM)"]
+      },
+      "aging": {
+        "focus": "Firmness & fine lines",
+        "items": ["Antioxidant serum (Vitamin C, AM)", "Retinoid ladder — start low (PM)", "Peptide moisturizer (PM)"]
+      },
+      "oil": {
+        "focus": "Sebum balance",
+        "items": ["Balancing gel cleanser", "Niacinamide / zinc toner (AM)", "Gel-cream + matte SPF (AM)"]
+      },
+      "default": {
+        "focus": "Foundations first",
+        "items": ["Gentle cleanser", "Hydrating toner or essence", "Moisturizer + SPF 30+ (AM)"]
+      },
+      "empty": {
+        "focus": "Tell us a bit more",
+        "items": ["Share dryness, oiliness, or sensitivity for tailored steps."]
+      }
+    }
+  },
+  "chat": {
+    "eyebrow": "Assistant",
+    "sectionTitle": "AI chat (simulated)",
+    "sectionSubtitle": "Ask questions — responses are scripted for this MVP and ready for a real model swap.",
+    "placeholder": "Ask about routines, ingredients, or sensitivity…",
+    "send": "Send",
+    "thinking": "Thinking…",
+    "welcome": "Hi — I'm your PCA assistant. Ask about dryness, acne, SPF, or ingredients.",
+    "you": "You",
+    "assistant": "PCA AI"
+  },
+  "testimonials": {
+    "eyebrow": "Proof",
+    "sectionTitle": "Loved by conscious skincare fans",
+    "sectionSubtitle": "Real outcomes from beta testers — anonymized for privacy.",
+    "t1": {
+      "quote": "Finally a routine that doesn't overwhelm me. The ingredient checker saved me from a bad combo.",
+      "name": "Elena M.",
+      "role": "Product designer"
+    },
+    "t2": {
+      "quote": "Feels like a calm dermatology desk — precise, patient, and premium.",
+      "name": "James K.",
+      "role": "Founder"
+    },
+    "t3": {
+      "quote": "Progress tracking made consistency actually enjoyable. My barrier feels stronger.",
+      "name": "Amira S.",
+      "role": "Clinical researcher"
+    },
+    "t4": {
+      "quote": "Recommendations explained the 'why' — not just another product grid.",
+      "name": "Noah P.",
+      "role": "Engineer"
+    },
+    "t5": {
+      "quote": "Smart notifications respect my nights off. Thoughtful UX.",
+      "name": "Sofia L.",
+      "role": "Artist"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Plans",
+    "sectionTitle": "Plans that scale with your glow",
+    "sectionSubtitle": "Upgrade when you're ready — cancel anytime.",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/month",
+      "cta": "Start free",
+      "features": ["Basic routine templates", "Weekly tips", "Community roadmap access"]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$19",
+      "period": "/month",
+      "cta": "Choose Pro",
+      "badge": "Popular",
+      "features": ["Full AI analysis", "Ingredient checker", "Progress dashboard", "Export routines"]
+    },
+    "premium": {
+      "name": "Premium",
+      "price": "$39",
+      "period": "/month",
+      "cta": "Go Premium",
+      "features": ["Everything in Pro", "Priority recommendations", "Seasonal recalibration", "Concierge onboarding"]
+    },
+    "comparison": "Compare plans",
+    "featureCol": "Highlights"
+  },
+  "cta": {
+    "title": "Start Your Personalized Skincare Journey Today",
+    "subtitle": "Join thousands mapping calmer, clearer routines with PCA.",
+    "button": "Create free account",
+    "secondary": "Talk to simulated AI"
+  },
+  "footer": {
+    "tagline": "Luxury clarity for everyday skin.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "rights": "All rights reserved.",
+    "email": "hello@personalizedcosmetic.ai",
+    "socialLabel": "Social"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "registerTitle": "Create your PCA account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "submitLogin": "Log in",
+    "submitRegister": "Create account",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "signupLink": "Sign up",
+    "loginLink": "Log in",
+    "emailInvalid": "Please enter a valid email address.",
+    "passwordShort": "Password must be at least 8 characters.",
+    "passwordMismatch": "Passwords do not match.",
+    "loginFailed": "Invalid email or password.",
+    "registerExists": "An account with this email already exists.",
+    "successRegister": "Account created. You can log in now."
+  },
+  "dashboard": {
+    "title": "Your dashboard",
+    "greeting": "Hi",
+    "emailLabel": "Signed in as",
+    "routineTitle": "Your skincare routine",
+    "routineMorning": "Morning",
+    "routineEvening": "Evening",
+    "routineMorningItems": ["Gentle cleanser", "Hydrating essence", "SPF 50+"],
+    "routineEveningItems": ["Oil cleanse", "Barrier cream", "Targeted serum (2×/week)"],
+    "notesTitle": "Your notes",
+    "notesPlaceholder": "Track flares, products, or questions for your clinician…",
+    "notesSaved": "Saved locally",
+    "futureApi": "This dashboard is wired for future API hooks: swap the data layer without touching UI."
+  },
+  "a11y": {
+    "themeLight": "Switch to light theme",
+    "themeDark": "Switch to dark theme",
+    "langSwitcher": "Language"
+  },
+  "common": {
+    "loading": "Loading"
+  }
+}

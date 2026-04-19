@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "title": "Personalized Cosmetic AI — Pielęgnacja skóry dopasowana do Ciebie",
+    "description": "Analiza skóry wspierana AI, spersonalizowane rutyny, sprawdzanie składników i premium rekomendacje.",
+    "ogTitle": "Personalized Cosmetic AI",
+    "ogDescription": "AI, które rozumie Twoją skórę lepiej niż Ty."
+  },
+  "nav": {
+    "brand": "PCA Skin AI",
+    "features": "Funkcje",
+    "howItWorks": "Jak to działa",
+    "demo": "Demo",
+    "chat": "Czat",
+    "pricing": "Cennik",
+    "login": "Zaloguj się",
+    "register": "Załóż konto",
+    "dashboard": "Panel",
+    "logout": "Wyloguj",
+    "menuOpen": "Otwórz menu",
+    "menuClose": "Zamknij menu",
+    "skipToContent": "Przejdź do treści"
+  },
+  "hero": {
+    "badge": "Asystent pielęgnacji AI",
+    "title": "AI, które rozumie Twoją skórę lepiej niż Ty",
+    "subtitle": "Spersonalizowane rutyny, dobór z uwzględnieniem składników i spokojne wsparcie — dla prawdziwej skóry, nie dla zgadywania.",
+    "ctaPrimary": "Zacznij teraz",
+    "ctaSecondary": "Wypróbuj demo",
+    "trustLine": "Prywatność • UX inspirowany dermatologią • Na co dzień",
+    "cardTitle": "Rutyna PCA",
+    "cardDesc": "Oczyszczanie · Esencja · Krem na barierę · SPF — prowadzone przez kontekst AI."
+  },
+  "features": {
+    "eyebrow": "Możliwości",
+    "sectionTitle": "Wszystko, czego brakowało Twojej rutynie",
+    "sectionSubtitle": "Narzędzia premium jak luksusowe serum — precyzyjne, spokojne, dopracowane.",
+    "skinAnalysis": {
+      "title": "Analiza skóry AI",
+      "desc": "Odczyt tonu, faktury i sezonowych zmian ze zdjęć lub opisu."
+    },
+    "routineBuilder": {
+      "title": "Kreator rutyny",
+      "desc": "Poranne i wieczorne kroki dopasowane do wrażliwości i klimatu."
+    },
+    "recommendations": {
+      "title": "Rekomendacje produktów",
+      "desc": "Dobierz aktywne składniki do celów z jasnym uzasadnieniem."
+    },
+    "ingredientChecker": {
+      "title": "Sprawdzanie INCI",
+      "desc": "Dekoduj składy i wykrywaj konflikty przed zakupem."
+    },
+    "progress": {
+      "title": "Śledzenie postępów",
+      "desc": "Wizualne punkty kontrolne bez presji."
+    },
+    "notifications": {
+      "title": "Inteligentne powiadomienia",
+      "desc": "Przypomnienia szanujące grafik i dni regeneracji bariery."
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Proces",
+    "sectionTitle": "Jak to działa",
+    "sectionSubtitle": "Trzy spokojne kroki od chaosu do jasności.",
+    "step1": {
+      "title": "Opisz lub prześlij skórę",
+      "desc": "Powiedz, jak się czujesz — lub dodaj zdjęcie dla pełniejszego kontekstu."
+    },
+    "step2": {
+      "title": "AI analizuje potrzeby",
+      "desc": "Modele oceniają barierę, czynniki wyzwalające i cele — nie slogan marketingowy."
+    },
+    "step3": {
+      "title": "Otrzymujesz rutynę",
+      "desc": "Jasne kroki, zamiany produktów i punkty kontrolne."
+    }
+  },
+  "demo": {
+    "eyebrow": "Symulacja",
+    "sectionTitle": "Interaktywne demo",
+    "sectionSubtitle": "Wypróbuj symulowaną analizę — bez rejestracji.",
+    "label": "Opisz swoją skórę",
+    "placeholder": "np. suche policzki, T-strefa tłusta, pojedyncze pryszcze…",
+    "analyze": "Analizuj",
+    "analyzing": "Analizowanie…",
+    "resultTitle": "Sugerowany kierunek",
+    "fallback": "Na podstawie notatek priorytetem jest wsparcie bariery i ostrożne aktywa.",
+    "hint": "Wskazówka: spróbuj słów takich jak „sucha”, „trądzik”, „zaczerwienienie”, „starzenie”.",
+    "idlePanel": "Podgląd rutyny pojawi się tutaj po analizie.",
+    "loadingSteps": ["Czytanie opisu", "Mapowanie czynników", "Tworzenie rutyny"],
+    "routineTitle": "Zarys rutyny",
+    "results": {
+      "hydration": {
+        "focus": "Nawilżenie i regeneracja bariery",
+        "items": ["Delikatny żel bez SLS (rano/wieczór)", "Esencja z HA i ceramidami", "Bogaty krem na barierę (wieczór)"]
+      },
+      "acne": {
+        "focus": "Klarowność i kontrola sebum",
+        "items": ["Mycie z kwasem salicylowym 2–3×/tydz. (wieczór)", "Niacynamid + lekki żel", "Niekomedogenne SPF 50+ (rano)"]
+      },
+      "sensitive": {
+        "focus": "Kojenie i zaczerwienienia",
+        "items": ["Micelarny lub olejowy demakijaż", "Centella / azeloglicyna", "Mineralne SPF (rano)"]
+      },
+      "aging": {
+        "focus": "Jędrność i drobne linie",
+        "items": ["Serum antyoksydacyjne (wit. C, rano)", "Retinoidy — od niskiej mocy (wieczór)", "Krem peptydowy (wieczór)"]
+      },
+      "oil": {
+        "focus": "Równowaga sebum",
+        "items": ["Żelowy balancer", "Tonik z niacynamidem / cynkiem (rano)", "Żel-krem + matowe SPF (rano)"]
+      },
+      "default": {
+        "focus": "Najpierw podstawy",
+        "items": ["Delikatny żel", "Nawilżający toner lub esencja", "Krem + SPF 30+ (rano)"]
+      },
+      "empty": {
+        "focus": "Powiedz nam więcej",
+        "items": ["Opisz suchość, przetłuszczanie lub wrażliwość — dobierzemy kroki."]
+      }
+    }
+  },
+  "chat": {
+    "eyebrow": "Asystent",
+    "sectionTitle": "Czat AI (symulowany)",
+    "sectionSubtitle": "Zadaj pytania — odpowiedzi są przygotowane na potrzeby MVP; łatwo podmienić na prawdziwy model.",
+    "placeholder": "Zapytaj o rutyny, składniki lub wrażliwość…",
+    "send": "Wyślij",
+    "thinking": "Myślę…",
+    "welcome": "Cześć — jestem asystentem PCA. Pytaj o suchość, trądzik, SPF lub składniki.",
+    "you": "Ty",
+    "assistant": "PCA AI"
+  },
+  "testimonials": {
+    "eyebrow": "Dowód",
+    "sectionTitle": "Polecane przez świadomych użytkowników",
+    "sectionSubtitle": "Efekty testerów beta — zanonimizowane dla prywatności.",
+    "t1": {
+      "quote": "Wreszcie rutyna, która mnie nie przytłacza. Sprawdzanie INCI uratowało mnie przed złym połączeniem.",
+      "name": "Elena M.",
+      "role": "Projektantka produktu"
+    },
+    "t2": {
+      "quote": "Jak spokojne stanowisko dermatologa — precyzyjnie, cierpliwie, premium.",
+      "name": "James K.",
+      "role": "Founder"
+    },
+    "t3": {
+      "quote": "Śledzenie postępów uczyniło regularność przyjemnością. Bariera jest mocniejsza.",
+      "name": "Amira S.",
+      "role": "Badaczka kliniczna"
+    },
+    "t4": {
+      "quote": "Rekomendacje wyjaśniały „dlaczego” — nie kolejna siatka produktów.",
+      "name": "Noah P.",
+      "role": "Inżynier"
+    },
+    "t5": {
+      "quote": "Inteligentne powiadomienia szanują wieczory wolne. Przemyślany UX.",
+      "name": "Sofia L.",
+      "role": "Artystka"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Plany",
+    "sectionTitle": "Plany, które rosną z Tobą",
+    "sectionSubtitle": "Ulepszaj, kiedy chcesz — anuluj w dowolnym momencie.",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/mies.",
+      "cta": "Zacznij za darmo",
+      "features": ["Podstawowe szablony rutyn", "Tygodniowe wskazówki", "Podgląd roadmapy"]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$19",
+      "period": "/mies.",
+      "cta": "Wybierz Pro",
+      "badge": "Popularne",
+      "features": ["Pełna analiza AI", "Sprawdzanie składników", "Panel postępów", "Eksport rutyn"]
+    },
+    "premium": {
+      "name": "Premium",
+      "price": "$39",
+      "period": "/mies.",
+      "cta": "Wybierz Premium",
+      "features": ["Wszystko z Pro", "Priorytetowe rekomendacje", "Sezonowa korekta", "Onboarding concierge"]
+    },
+    "comparison": "Porównaj plany",
+    "featureCol": "Najważniejsze"
+  },
+  "cta": {
+    "title": "Zacznij spersonalizowaną pielęgnację już dziś",
+    "subtitle": "Dołącz do tysięcy osób tworzących spokojniejsze, jaśniejsze rutyny z PCA.",
+    "button": "Załóż darmowe konto",
+    "secondary": "Porozmawiaj z symulowanym AI"
+  },
+  "footer": {
+    "tagline": "Luksusowa jasność na co dzień.",
+    "product": "Produkt",
+    "company": "Firma",
+    "legal": "Prawne",
+    "about": "O nas",
+    "careers": "Kariera",
+    "contact": "Kontakt",
+    "terms": "Regulamin",
+    "privacy": "Prywatność",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "email": "hello@personalizedcosmetic.ai",
+    "socialLabel": "Social"
+  },
+  "auth": {
+    "loginTitle": "Witaj ponownie",
+    "registerTitle": "Załóż konto PCA",
+    "email": "E-mail",
+    "password": "Hasło",
+    "confirmPassword": "Potwierdź hasło",
+    "submitLogin": "Zaloguj się",
+    "submitRegister": "Utwórz konto",
+    "noAccount": "Nie masz konta?",
+    "hasAccount": "Masz już konto?",
+    "signupLink": "Zarejestruj się",
+    "loginLink": "Zaloguj się",
+    "emailInvalid": "Podaj poprawny adres e-mail.",
+    "passwordShort": "Hasło musi mieć co najmniej 8 znaków.",
+    "passwordMismatch": "Hasła nie są zgodne.",
+    "loginFailed": "Nieprawidłowy e-mail lub hasło.",
+    "registerExists": "Konto z tym adresem e-mail już istnieje.",
+    "successRegister": "Konto utworzone. Możesz się zalogować."
+  },
+  "dashboard": {
+    "title": "Twój panel",
+    "greeting": "Cześć",
+    "emailLabel": "Zalogowano jako",
+    "routineTitle": "Twoja rutyna",
+    "routineMorning": "Rano",
+    "routineEvening": "Wieczór",
+    "routineMorningItems": ["Delikatny żel", "Esencja nawilżająca", "SPF 50+"],
+    "routineEveningItems": ["Oczyszczanie olejem", "Krem na barierę", "Serum punktowe (2×/tydz.)"],
+    "notesTitle": "Twoje notatki",
+    "notesPlaceholder": "Śledź stany skórne, produkty lub pytania do lekarza…",
+    "notesSaved": "Zapisano lokalnie",
+    "futureApi": "Panel przygotowany pod przyszłe API: zamień warstwę danych bez zmiany UI."
+  },
+  "a11y": {
+    "themeLight": "Przełącz na jasny motyw",
+    "themeDark": "Przełącz na ciemny motyw",
+    "langSwitcher": "Język"
+  },
+  "common": {
+    "loading": "Ładowanie"
+  }
+}
